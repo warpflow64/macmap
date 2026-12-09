@@ -18,7 +18,7 @@
 ## インストール
 
 ```bash
-cargo install --git https://github.com/JarodBruce/macmap.git
+cargo install --git https://github.com/warpflow64/macmap.git
 ```
 
 ## 使用方法
