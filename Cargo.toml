@@ -4,7 +4,7 @@ version = "0.2.2"
 edition = "2021"
 description = "A command-line tool to scan local networks and map IP addresses to MAC addresses." # パッケージの説明
 license = "MIT" # READMEに記載されているライセンス
-repository = "https://github.com/JarodBruce/macmap" # リポジトリのURL
+repository = "https://github.com/warpflow64/macmap" # リポジトリのURL
 readme = "README.md"
 
 [dependencies]
